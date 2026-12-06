@@ -1,19 +1,15 @@
 [![make.fun · u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
-[![make.fun · rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/eager-otter-56/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
-[![make.fun · reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/eager-otter-56/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![make.fun rank · u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/eager-otter-56/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![make.fun reward · u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/eager-otter-56/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
 
-# One Line to Your Past Self Before That Trade
+# Liquidated Before the Low
 
-The warning I wish I could send back to myself right before that one trade — the 10x long opened at the Dec 2 close, liquidated by the Dec 3 print.
+One line to your past self before that trade — a make.fun bounty entry.
 
-> Don't open that 10x long at $58,935 on Tuesday — Wednesday prints $50,855 and the exchange keeps your stack as a souvenir.
+The line (140 characters):
 
-## Why this line
+> Don't open that 10x long at $58,935 on Tuesday — you're liquidated near $53,000 on the way down, before Wednesday's $50,855 low even prints.
 
-- It is addressed directly to the past self, before a specific trade (a 10x BTC long at the Dec 2, 2026 close of $58,935).
-- It names the exact consequence a day later (Dec 3 low $50,855) and the visceral cost: liquidation, the exchange keeping the stack "as a souvenir".
-- The numbers are real: Dec 2 close $58,935; Dec 3 low $50,855 (BTC crash week, Dec 2026).
+Grounded in the real December 2026 crash week: Bitcoin closed Tuesday Dec 2 at $58,935 and printed a $50,855 low on Wednesday Dec 3. A 10x long opened at that close is liquidated near $53,000 (the naive 10% adverse move) on the way down — the position dies before the low even prints, which is exactly the fact that would have stopped the trade.
 
-## How it runs
-
-`main.py` writes the entry text to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`), with in-program gate assertions (1–280 characters, single line) and a read-back check.
+`main.py` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`), asserting the gate (one line, 1–280 chars) before and after writing.
